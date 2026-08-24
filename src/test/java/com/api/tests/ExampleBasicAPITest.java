@@ -67,7 +67,7 @@ public class ExampleBasicAPITest extends BaseTest {
      */
     @Test
     public void testGetUserValidateBody() {
-        logTestStart("Get User - Validate Response Body");
+        logTestStart("Get User - Validate the Response Body");
 
         given()
                 .spec(getRequestSpec())
