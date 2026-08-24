@@ -1,0 +1,515 @@
+00:16:43.406 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST SUITE STARTING ==========
+00:16:43.407 [main] INFO  com.api.tests.ExampleBasicAPITest - Loading configuration from Config class...
+00:16:43.408 [main] INFO  com.api.framework.Config - ======================================
+00:16:43.408 [main] INFO  com.api.framework.Config - Loading configuration for environment: dev
+00:16:43.408 [main] INFO  com.api.framework.Config - ======================================
+00:16:43.408 [main] DEBUG com.api.framework.Config - Loaded properties from: config.properties
+00:16:43.409 [main] DEBUG com.api.framework.Config - Loaded properties from: config-dev.properties
+00:16:43.409 [main] INFO  com.api.framework.Config - Configuration loaded successfully:
+00:16:43.409 [main] INFO  com.api.framework.Config -   Base URL: https://jsonplaceholder.typicode.com
+00:16:43.409 [main] INFO  com.api.framework.Config -   Timeout (ms): 10000
+00:16:43.409 [main] INFO  com.api.framework.Config -   Connection Timeout (ms): 5000
+00:16:43.409 [main] INFO  com.api.framework.Config -   Read Timeout (ms): 10000
+00:16:43.409 [main] INFO  com.api.framework.Config -   Max Retries: 2
+00:16:43.409 [main] INFO  com.api.framework.Config -   Request Logging: true
+00:16:43.409 [main] INFO  com.api.framework.Config -   Response Logging: true
+00:16:43.409 [main] INFO  com.api.tests.ExampleBasicAPITest - Environment: dev
+00:16:43.409 [main] INFO  com.api.tests.ExampleBasicAPITest - Configuration loaded:
+00:16:43.409 [main] INFO  com.api.tests.ExampleBasicAPITest -   Base URL: https://jsonplaceholder.typicode.com
+00:16:43.409 [main] INFO  com.api.tests.ExampleBasicAPITest -   Connection Timeout: 5000 ms
+00:16:43.409 [main] INFO  com.api.tests.ExampleBasicAPITest -   Socket Timeout: 10000 ms
+00:16:43.567 [main] INFO  com.api.tests.ExampleBasicAPITest - REST Assured configured with environment-specific settings
+00:16:43.576 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== Setting up test class: ExampleBasicAPITest ==========
+00:16:43.645 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:16:43.645 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Create New Post ==========
+00:16:43.645 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597203645
+00:16:44.817 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Create New Post ==========
+00:16:44.817 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:16:44.819 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:16:44.819 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Get Non-existent User - Should Return 404 ==========
+00:16:44.819 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597204819
+00:16:45.506 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Get Non-existent User - Should Return 404 ==========
+00:16:45.507 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:16:45.509 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:16:45.510 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Get User By ID ==========
+00:16:45.510 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597205510
+00:16:45.950 [main] INFO  com.api.tests.ExampleBasicAPITest - Response Status: 200
+00:16:45.950 [main] INFO  com.api.tests.ExampleBasicAPITest - Response Time: 428 ms
+00:16:45.951 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Get User By ID ==========
+00:16:45.951 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:16:45.952 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:16:45.952 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Get User - Validate Response Body ==========
+00:16:45.952 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597205952
+00:16:46.416 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Get User - Validate Response Body ==========
+00:16:46.417 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:16:46.419 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:16:46.419 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Get Users - Verify Array Size ==========
+00:16:46.419 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597206419
+00:16:46.866 [main] INFO  com.api.tests.ExampleBasicAPITest - Total users returned: 10
+00:16:46.867 [main] INFO  com.api.tests.ExampleBasicAPITest - ✓ Users list is not empty
+00:16:46.867 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Get Users - Verify Array Size ==========
+00:16:46.867 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:19:41.386 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST SUITE STARTING ==========
+00:19:41.387 [main] INFO  com.api.tests.ExampleBasicAPITest - Loading configuration from Config class...
+00:19:41.388 [main] INFO  com.api.framework.Config - ======================================
+00:19:41.388 [main] INFO  com.api.framework.Config - Loading configuration for environment: dev
+00:19:41.388 [main] INFO  com.api.framework.Config - ======================================
+00:19:41.388 [main] DEBUG com.api.framework.Config - Loaded properties from: config.properties
+00:19:41.389 [main] DEBUG com.api.framework.Config - Loaded properties from: config-dev.properties
+00:19:41.389 [main] INFO  com.api.framework.Config - Configuration loaded successfully:
+00:19:41.389 [main] INFO  com.api.framework.Config -   Base URL: https://jsonplaceholder.typicode.com
+00:19:41.389 [main] INFO  com.api.framework.Config -   Timeout (ms): 10000
+00:19:41.389 [main] INFO  com.api.framework.Config -   Connection Timeout (ms): 5000
+00:19:41.389 [main] INFO  com.api.framework.Config -   Read Timeout (ms): 10000
+00:19:41.389 [main] INFO  com.api.framework.Config -   Max Retries: 2
+00:19:41.389 [main] INFO  com.api.framework.Config -   Request Logging: true
+00:19:41.389 [main] INFO  com.api.framework.Config -   Response Logging: true
+00:19:41.389 [main] INFO  com.api.tests.ExampleBasicAPITest - Environment: dev
+00:19:41.389 [main] INFO  com.api.tests.ExampleBasicAPITest - Configuration loaded:
+00:19:41.389 [main] INFO  com.api.tests.ExampleBasicAPITest -   Base URL: https://jsonplaceholder.typicode.com
+00:19:41.389 [main] INFO  com.api.tests.ExampleBasicAPITest -   Connection Timeout: 5000 ms
+00:19:41.389 [main] INFO  com.api.tests.ExampleBasicAPITest -   Socket Timeout: 10000 ms
+00:19:41.539 [main] INFO  com.api.tests.ExampleBasicAPITest - REST Assured configured with environment-specific settings
+00:19:41.542 [main] INFO  c.a.framework.listeners.TestListener - Test suite started: Smoke Suite
+00:19:41.548 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== Setting up test class: ExampleBasicAPITest ==========
+00:19:41.617 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testCreatePost
+00:19:41.617 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:19:41.617 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Create New Post ==========
+00:19:41.617 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597381617
+00:19:42.879 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Create New Post ==========
+00:19:42.879 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:19:42.879 [main] INFO  c.a.framework.listeners.TestListener - PASS: testCreatePost
+00:19:42.880 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testGetNonExistentUser
+00:19:42.880 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:19:42.880 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Get Non-existent User - Should Return 404 ==========
+00:19:42.880 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597382880
+00:19:43.602 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Get Non-existent User - Should Return 404 ==========
+00:19:43.602 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:19:43.603 [main] INFO  c.a.framework.listeners.TestListener - PASS: testGetNonExistentUser
+00:19:43.605 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testGetUserById
+00:19:43.605 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:19:43.605 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Get User By ID ==========
+00:19:43.606 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597383606
+00:19:44.030 [main] INFO  com.api.tests.ExampleBasicAPITest - Response Status: 200
+00:19:44.030 [main] INFO  com.api.tests.ExampleBasicAPITest - Response Time: 412 ms
+00:19:44.030 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Get User By ID ==========
+00:19:44.031 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:19:44.031 [main] INFO  c.a.framework.listeners.TestListener - PASS: testGetUserById
+00:19:44.032 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testGetUserValidateBody
+00:19:44.032 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:19:44.032 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Get User - Validate Response Body ==========
+00:19:44.033 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597384033
+00:19:44.499 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Get User - Validate Response Body ==========
+00:19:44.499 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:19:44.500 [main] INFO  c.a.framework.listeners.TestListener - PASS: testGetUserValidateBody
+00:19:44.500 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testGetUsersAndVerifyCount
+00:19:44.500 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:19:44.500 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Get Users - Verify Array Size ==========
+00:19:44.500 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597384500
+00:19:44.936 [main] INFO  com.api.tests.ExampleBasicAPITest - Total users returned: 10
+00:19:44.936 [main] INFO  com.api.tests.ExampleBasicAPITest - ✓ Users list is not empty
+00:19:44.937 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Get Users - Verify Array Size ==========
+00:19:44.937 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:19:44.937 [main] INFO  c.a.framework.listeners.TestListener - PASS: testGetUsersAndVerifyCount
+00:22:22.988 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST SUITE STARTING ==========
+00:22:22.989 [main] INFO  com.api.tests.ExampleBasicAPITest - Loading configuration from Config class...
+00:22:22.989 [main] INFO  com.api.framework.Config - ======================================
+00:22:22.989 [main] INFO  com.api.framework.Config - Loading configuration for environment: dev
+00:22:22.990 [main] INFO  com.api.framework.Config - ======================================
+00:22:22.990 [main] DEBUG com.api.framework.Config - Loaded properties from: config.properties
+00:22:22.990 [main] DEBUG com.api.framework.Config - Loaded properties from: config-dev.properties
+00:22:22.990 [main] INFO  com.api.framework.Config - Configuration loaded successfully:
+00:22:22.991 [main] INFO  com.api.framework.Config -   Base URL: https://jsonplaceholder.typicode.com
+00:22:22.991 [main] INFO  com.api.framework.Config -   Timeout (ms): 10000
+00:22:22.991 [main] INFO  com.api.framework.Config -   Connection Timeout (ms): 5000
+00:22:22.991 [main] INFO  com.api.framework.Config -   Read Timeout (ms): 10000
+00:22:22.991 [main] INFO  com.api.framework.Config -   Max Retries: 2
+00:22:22.991 [main] INFO  com.api.framework.Config -   Request Logging: true
+00:22:22.991 [main] INFO  com.api.framework.Config -   Response Logging: true
+00:22:22.991 [main] INFO  com.api.tests.ExampleBasicAPITest - Environment: dev
+00:22:22.991 [main] INFO  com.api.tests.ExampleBasicAPITest - Configuration loaded:
+00:22:22.991 [main] INFO  com.api.tests.ExampleBasicAPITest -   Base URL: https://jsonplaceholder.typicode.com
+00:22:22.991 [main] INFO  com.api.tests.ExampleBasicAPITest -   Connection Timeout: 5000 ms
+00:22:22.991 [main] INFO  com.api.tests.ExampleBasicAPITest -   Socket Timeout: 10000 ms
+00:22:23.153 [main] INFO  com.api.tests.ExampleBasicAPITest - REST Assured configured with environment-specific settings
+00:22:23.155 [main] INFO  c.a.framework.listeners.TestListener - Test suite started: Smoke Suite
+00:22:23.163 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== Setting up test class: ExampleBasicAPITest ==========
+00:22:23.229 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testCreatePost
+00:22:23.230 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:22:23.230 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Create New Post ==========
+00:22:23.230 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597543230
+00:22:24.247 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Create New Post ==========
+00:22:24.247 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:22:24.248 [main] INFO  c.a.framework.listeners.TestListener - PASS: testCreatePost
+00:22:24.248 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testGetNonExistentUser
+00:22:24.248 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:22:24.248 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Get Non-existent User - Should Return 404 ==========
+00:22:24.248 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597544248
+00:22:25.061 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Get Non-existent User - Should Return 404 ==========
+00:22:25.062 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:22:25.063 [main] INFO  c.a.framework.listeners.TestListener - PASS: testGetNonExistentUser
+00:22:25.064 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testGetUserById
+00:22:25.065 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:22:25.065 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Get User By ID ==========
+00:22:25.065 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597545065
+00:22:25.260 [main] INFO  com.api.tests.ExampleBasicAPITest - Response Status: 200
+00:22:25.260 [main] INFO  com.api.tests.ExampleBasicAPITest - Response Time: 181 ms
+00:22:25.260 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Get User By ID ==========
+00:22:25.261 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:22:25.261 [main] INFO  c.a.framework.listeners.TestListener - PASS: testGetUserById
+00:22:25.261 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testGetUserValidateBody
+00:22:25.262 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:22:25.262 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Get User - Validate Response Body ==========
+00:22:25.262 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597545262
+00:22:25.457 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Get User - Validate Response Body ==========
+00:22:25.457 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:22:25.457 [main] INFO  c.a.framework.listeners.TestListener - PASS: testGetUserValidateBody
+00:22:25.459 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testGetUsersAndVerifyCount
+00:22:25.459 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:22:25.459 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Get Users - Verify Array Size ==========
+00:22:25.459 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597545459
+00:22:25.624 [main] INFO  com.api.tests.ExampleBasicAPITest - Total users returned: 10
+00:22:25.625 [main] INFO  com.api.tests.ExampleBasicAPITest - ✓ Users list is not empty
+00:22:25.625 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Get Users - Verify Array Size ==========
+00:22:25.625 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:22:25.625 [main] INFO  c.a.framework.listeners.TestListener - PASS: testGetUsersAndVerifyCount
+00:26:53.560 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST SUITE STARTING ==========
+00:26:53.560 [main] INFO  com.api.tests.ExampleBasicAPITest - Loading configuration from Config class...
+00:26:53.561 [main] INFO  com.api.framework.Config - ======================================
+00:26:53.561 [main] INFO  com.api.framework.Config - Loading configuration for environment: dev
+00:26:53.562 [main] INFO  com.api.framework.Config - ======================================
+00:26:53.562 [main] DEBUG com.api.framework.Config - Loaded properties from: config.properties
+00:26:53.562 [main] DEBUG com.api.framework.Config - Loaded properties from: config-dev.properties
+00:26:53.562 [main] INFO  com.api.framework.Config - Configuration loaded successfully:
+00:26:53.562 [main] INFO  com.api.framework.Config -   Base URL: https://jsonplaceholder.typicode.com
+00:26:53.562 [main] INFO  com.api.framework.Config -   Timeout (ms): 10000
+00:26:53.562 [main] INFO  com.api.framework.Config -   Connection Timeout (ms): 5000
+00:26:53.563 [main] INFO  com.api.framework.Config -   Read Timeout (ms): 10000
+00:26:53.563 [main] INFO  com.api.framework.Config -   Max Retries: 2
+00:26:53.563 [main] INFO  com.api.framework.Config -   Request Logging: true
+00:26:53.563 [main] INFO  com.api.framework.Config -   Response Logging: true
+00:26:53.563 [main] INFO  com.api.tests.ExampleBasicAPITest - Environment: dev
+00:26:53.563 [main] INFO  com.api.tests.ExampleBasicAPITest - Configuration loaded:
+00:26:53.563 [main] INFO  com.api.tests.ExampleBasicAPITest -   Base URL: https://jsonplaceholder.typicode.com
+00:26:53.563 [main] INFO  com.api.tests.ExampleBasicAPITest -   Connection Timeout: 5000 ms
+00:26:53.563 [main] INFO  com.api.tests.ExampleBasicAPITest -   Socket Timeout: 10000 ms
+00:26:53.829 [main] INFO  com.api.tests.ExampleBasicAPITest - REST Assured configured with environment-specific settings
+00:26:53.831 [main] INFO  c.a.framework.listeners.TestListener - Test suite started: Smoke Suite
+00:26:53.838 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== Setting up test class: ExampleBasicAPITest ==========
+00:26:53.976 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testCreatePost
+00:26:53.976 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:26:53.976 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Create New Post ==========
+00:26:53.976 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597813976
+00:26:55.069 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Create New Post ==========
+00:26:55.069 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:26:55.070 [main] INFO  c.a.framework.listeners.TestListener - PASS: testCreatePost
+00:26:55.074 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testCreateUserWithPojo
+00:26:55.074 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:26:55.074 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Create User via POJO ==========
+00:26:55.074 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597815074
+00:26:55.989 [main] INFO  com.api.tests.ExampleBasicAPITest - Created user: User{id=11, name='Service User', username='service.user', email='service.user@example.com', phone='null', status='active'}
+00:26:55.993 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Create User via POJO ==========
+00:26:55.993 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:26:55.994 [main] INFO  c.a.framework.listeners.TestListener - PASS: testCreateUserWithPojo
+00:26:55.994 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testGetNonExistentUser
+00:26:55.994 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:26:55.995 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Get Non-existent User - Should Return 404 ==========
+00:26:55.995 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597815995
+00:26:56.848 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Get Non-existent User - Should Return 404 ==========
+00:26:56.849 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:26:56.850 [main] INFO  c.a.framework.listeners.TestListener - PASS: testGetNonExistentUser
+00:26:56.852 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testGetUserById
+00:26:56.852 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:26:56.852 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Get User By ID ==========
+00:26:56.853 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597816853
+00:26:57.050 [main] ERROR c.a.framework.listeners.TestListener - FAIL: testGetUserById
+java.lang.RuntimeException: com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field "suite" (class com.api.framework.model.User$Address), not marked as ignorable (3 known properties: "street", "zipcode", "city"])
+ at [Source: (String)"{
+  "id": 1,
+  "name": "Leanne Graham",
+  "username": "Bret",
+  "email": "Sincere@april.biz",
+  "address": {
+    "street": "Kulas Light",
+    "suite": "Apt. 556",
+    "city": "Gwenborough",
+    "zipcode": "92998-3874",
+    "geo": {
+      "lat": "-37.3159",
+      "lng": "81.1496"
+    }
+  },
+  "phone": "1-770-736-8031 x56442",
+  "website": "hildegard.org",
+  "company": {
+    "name": "Romaguera-Crona",
+    "catchPhrase": "Multi-layered client-server neural-net",
+    "bs": "harness real-time e-marke"[truncated 9 chars]; line: 8, column: 15] (through reference chain: com.api.framework.model.User["address"]->com.api.framework.model.User$Address["suite"])
+	at io.restassured.internal.path.json.mapping.JsonPathJackson2ObjectDeserializer.deserialize(JsonPathJackson2ObjectDeserializer.java:30)
+	at io.restassured.path.json.mapping.JsonPathObjectDeserializer$deserialize.call(Unknown Source)
+	at io.restassured.internal.mapping.Jackson2Mapper.deserialize(Jackson2Mapper.groovy:58)
+	at io.restassured.mapper.ObjectMapper$deserialize$0.call(Unknown Source)
+	at io.restassured.internal.mapping.ObjectMapping.parseWithJackson2(ObjectMapping.groovy:254)
+	at io.restassured.internal.mapping.ObjectMapping$parseWithJackson2$1.callStatic(Unknown Source)
+	at io.restassured.internal.mapping.ObjectMapping.deserialize(ObjectMapping.groovy:56)
+	at io.restassured.internal.mapping.ObjectMapping$deserialize$0.call(Unknown Source)
+	at io.restassured.internal.RestAssuredResponseOptionsGroovyImpl.as(RestAssuredResponseOptionsGroovyImpl.groovy:229)
+	at io.restassured.internal.RestAssuredResponseOptionsImpl.as(RestAssuredResponseOptionsImpl.java:169)
+	at com.api.tests.ExampleBasicAPITest.testGetUserById(ExampleBasicAPITest.java:47)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field "suite" (class com.api.framework.model.User$Address), not marked as ignorable (3 known properties: "street", "zipcode", "city"])
+ at [Source: (String)"{
+  "id": 1,
+  "name": "Leanne Graham",
+  "username": "Bret",
+  "email": "Sincere@april.biz",
+  "address": {
+    "street": "Kulas Light",
+    "suite": "Apt. 556",
+    "city": "Gwenborough",
+    "zipcode": "92998-3874",
+    "geo": {
+      "lat": "-37.3159",
+      "lng": "81.1496"
+    }
+  },
+  "phone": "1-770-736-8031 x56442",
+  "website": "hildegard.org",
+  "company": {
+    "name": "Romaguera-Crona",
+    "catchPhrase": "Multi-layered client-server neural-net",
+    "bs": "harness real-time e-marke"[truncated 9 chars]; line: 8, column: 15] (through reference chain: com.api.framework.model.User["address"]->com.api.framework.model.User$Address["suite"])
+	at com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException.from(UnrecognizedPropertyException.java:61)
+	at com.fasterxml.jackson.databind.DeserializationContext.handleUnknownProperty(DeserializationContext.java:1132)
+	at com.fasterxml.jackson.databind.deser.std.StdDeserializer.handleUnknownProperty(StdDeserializer.java:2202)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.handleUnknownProperty(BeanDeserializerBase.java:1705)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.handleUnknownVanilla(BeanDeserializerBase.java:1683)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:320)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.deserialize(BeanDeserializer.java:177)
+	at com.fasterxml.jackson.databind.deser.impl.MethodProperty.deserializeAndSet(MethodProperty.java:129)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:314)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.deserialize(BeanDeserializer.java:177)
+	at com.fasterxml.jackson.databind.deser.DefaultDeserializationContext.readRootValue(DefaultDeserializationContext.java:323)
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4730)
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3677)
+	at io.restassured.internal.path.json.mapping.JsonPathJackson2ObjectDeserializer.deserialize(JsonPathJackson2ObjectDeserializer.java:28)
+	... 42 common frames omitted
+00:26:57.054 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testGetUserValidateBody
+00:26:57.054 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:26:57.054 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Get User - Validate Response Body ==========
+00:26:57.055 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597817055
+00:26:57.239 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Get User - Validate Response Body ==========
+00:26:57.239 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:26:57.240 [main] INFO  c.a.framework.listeners.TestListener - PASS: testGetUserValidateBody
+00:26:57.241 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testGetUsersAndVerifyCount
+00:26:57.241 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:26:57.241 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Get Users - Verify Array Size ==========
+00:26:57.241 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597817241
+00:26:57.409 [main] INFO  com.api.tests.ExampleBasicAPITest - Total users returned: 10
+00:26:57.409 [main] INFO  com.api.tests.ExampleBasicAPITest - ✓ Users list is not empty
+00:26:57.409 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Get Users - Verify Array Size ==========
+00:26:57.410 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:26:57.410 [main] INFO  c.a.framework.listeners.TestListener - PASS: testGetUsersAndVerifyCount
+00:29:06.834 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST SUITE STARTING ==========
+00:29:06.835 [main] INFO  com.api.tests.ExampleBasicAPITest - Loading configuration from Config class...
+00:29:06.836 [main] INFO  com.api.framework.Config - ======================================
+00:29:06.836 [main] INFO  com.api.framework.Config - Loading configuration for environment: dev
+00:29:06.837 [main] INFO  com.api.framework.Config - ======================================
+00:29:06.837 [main] DEBUG com.api.framework.Config - Loaded properties from: config.properties
+00:29:06.838 [main] DEBUG com.api.framework.Config - Loaded properties from: config-dev.properties
+00:29:06.838 [main] INFO  com.api.framework.Config - Configuration loaded successfully:
+00:29:06.838 [main] INFO  com.api.framework.Config -   Base URL: https://jsonplaceholder.typicode.com
+00:29:06.838 [main] INFO  com.api.framework.Config -   Timeout (ms): 10000
+00:29:06.838 [main] INFO  com.api.framework.Config -   Connection Timeout (ms): 5000
+00:29:06.838 [main] INFO  com.api.framework.Config -   Read Timeout (ms): 10000
+00:29:06.838 [main] INFO  com.api.framework.Config -   Max Retries: 2
+00:29:06.838 [main] INFO  com.api.framework.Config -   Request Logging: true
+00:29:06.838 [main] INFO  com.api.framework.Config -   Response Logging: true
+00:29:06.838 [main] INFO  com.api.tests.ExampleBasicAPITest - Environment: dev
+00:29:06.838 [main] INFO  com.api.tests.ExampleBasicAPITest - Configuration loaded:
+00:29:06.838 [main] INFO  com.api.tests.ExampleBasicAPITest -   Base URL: https://jsonplaceholder.typicode.com
+00:29:06.838 [main] INFO  com.api.tests.ExampleBasicAPITest -   Connection Timeout: 5000 ms
+00:29:06.838 [main] INFO  com.api.tests.ExampleBasicAPITest -   Socket Timeout: 10000 ms
+00:29:07.001 [main] INFO  com.api.tests.ExampleBasicAPITest - REST Assured configured with environment-specific settings
+00:29:07.004 [main] INFO  c.a.framework.listeners.TestListener - Test suite started: Smoke Suite
+00:29:07.009 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== Setting up test class: ExampleBasicAPITest ==========
+00:29:07.141 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testCreatePost
+00:29:07.142 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:29:07.142 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Create New Post ==========
+00:29:07.142 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597947142
+00:29:08.207 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Create New Post ==========
+00:29:08.207 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:29:08.208 [main] INFO  c.a.framework.listeners.TestListener - PASS: testCreatePost
+00:29:08.209 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testCreateUserWithPojo
+00:29:08.209 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:29:08.209 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Create User via POJO ==========
+00:29:08.209 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597948209
+00:29:08.210 [main] ERROR c.a.framework.listeners.TestListener - FAIL: testCreateUserWithPojo
+java.lang.Error: Unresolved compilation problem: 
+	The method setCompany(User.Company) in the type User is not applicable for the arguments (String)
+
+	at com.api.framework.builder.UserBuilder.build(UserBuilder.java:191)
+	at com.api.tests.ExampleBasicAPITest.testCreateUserWithPojo(ExampleBasicAPITest.java:191)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+00:29:08.212 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testGetNonExistentUser
+00:29:08.212 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:29:08.212 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Get Non-existent User - Should Return 404 ==========
+00:29:08.212 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597948212
+00:29:09.064 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Get Non-existent User - Should Return 404 ==========
+00:29:09.065 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:29:09.066 [main] INFO  c.a.framework.listeners.TestListener - PASS: testGetNonExistentUser
+00:29:09.068 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testGetUserById
+00:29:09.068 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:29:09.068 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Get User By ID ==========
+00:29:09.068 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597949068
+00:29:09.291 [main] INFO  com.api.tests.ExampleBasicAPITest - User from service model: User{id=1, name='Leanne Graham', username='Bret', email='Sincere@april.biz', phone='1-770-736-8031 x56442', status='null'}
+00:29:09.295 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Get User By ID ==========
+00:29:09.295 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:29:09.295 [main] INFO  c.a.framework.listeners.TestListener - PASS: testGetUserById
+00:29:09.296 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testGetUserValidateBody
+00:29:09.296 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:29:09.296 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Get User - Validate Response Body ==========
+00:29:09.296 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597949296
+00:29:09.492 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Get User - Validate Response Body ==========
+00:29:09.492 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:29:09.493 [main] INFO  c.a.framework.listeners.TestListener - PASS: testGetUserValidateBody
+00:29:09.494 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testGetUsersAndVerifyCount
+00:29:09.494 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:29:09.494 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Get Users - Verify Array Size ==========
+00:29:09.494 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787597949494
+00:29:09.665 [main] INFO  com.api.tests.ExampleBasicAPITest - Total users returned: 10
+00:29:09.666 [main] INFO  com.api.tests.ExampleBasicAPITest - ✓ Users list is not empty
+00:29:09.666 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Get Users - Verify Array Size ==========
+00:29:09.666 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:29:09.666 [main] INFO  c.a.framework.listeners.TestListener - PASS: testGetUsersAndVerifyCount
+00:30:49.036 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST SUITE STARTING ==========
+00:30:49.037 [main] INFO  com.api.tests.ExampleBasicAPITest - Loading configuration from Config class...
+00:30:49.038 [main] INFO  com.api.framework.Config - ======================================
+00:30:49.038 [main] INFO  com.api.framework.Config - Loading configuration for environment: dev
+00:30:49.038 [main] INFO  com.api.framework.Config - ======================================
+00:30:49.039 [main] DEBUG com.api.framework.Config - Loaded properties from: config.properties
+00:30:49.040 [main] DEBUG com.api.framework.Config - Loaded properties from: config-dev.properties
+00:30:49.040 [main] INFO  com.api.framework.Config - Configuration loaded successfully:
+00:30:49.040 [main] INFO  com.api.framework.Config -   Base URL: https://jsonplaceholder.typicode.com
+00:30:49.040 [main] INFO  com.api.framework.Config -   Timeout (ms): 10000
+00:30:49.040 [main] INFO  com.api.framework.Config -   Connection Timeout (ms): 5000
+00:30:49.040 [main] INFO  com.api.framework.Config -   Read Timeout (ms): 10000
+00:30:49.040 [main] INFO  com.api.framework.Config -   Max Retries: 2
+00:30:49.040 [main] INFO  com.api.framework.Config -   Request Logging: true
+00:30:49.040 [main] INFO  com.api.framework.Config -   Response Logging: true
+00:30:49.040 [main] INFO  com.api.tests.ExampleBasicAPITest - Environment: dev
+00:30:49.041 [main] INFO  com.api.tests.ExampleBasicAPITest - Configuration loaded:
+00:30:49.041 [main] INFO  com.api.tests.ExampleBasicAPITest -   Base URL: https://jsonplaceholder.typicode.com
+00:30:49.041 [main] INFO  com.api.tests.ExampleBasicAPITest -   Connection Timeout: 5000 ms
+00:30:49.041 [main] INFO  com.api.tests.ExampleBasicAPITest -   Socket Timeout: 10000 ms
+00:30:49.199 [main] INFO  com.api.tests.ExampleBasicAPITest - REST Assured configured with environment-specific settings
+00:30:49.201 [main] INFO  c.a.framework.listeners.TestListener - Test suite started: Smoke Suite
+00:30:49.207 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== Setting up test class: ExampleBasicAPITest ==========
+00:30:49.344 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testCreatePost
+00:30:49.344 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:30:49.344 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Create New Post ==========
+00:30:49.345 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787598049345
+00:30:50.382 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Create New Post ==========
+00:30:50.382 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:30:50.382 [main] INFO  c.a.framework.listeners.TestListener - PASS: testCreatePost
+00:30:50.383 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testCreateUserWithPojo
+00:30:50.384 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:30:50.384 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Create User via POJO ==========
+00:30:50.384 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787598050384
+00:30:51.314 [main] INFO  com.api.tests.ExampleBasicAPITest - Created user: User{id=11, name='Service User', username='service.user', email='service.user@example.com', phone='null', status='active'}
+00:30:51.318 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Create User via POJO ==========
+00:30:51.318 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:30:51.318 [main] INFO  c.a.framework.listeners.TestListener - PASS: testCreateUserWithPojo
+00:30:51.319 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testGetNonExistentUser
+00:30:51.319 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:30:51.319 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Get Non-existent User - Should Return 404 ==========
+00:30:51.319 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787598051319
+00:30:52.170 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Get Non-existent User - Should Return 404 ==========
+00:30:52.171 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:30:52.171 [main] INFO  c.a.framework.listeners.TestListener - PASS: testGetNonExistentUser
+00:30:52.173 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testGetUserById
+00:30:52.173 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:30:52.173 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Get User By ID ==========
+00:30:52.173 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787598052173
+00:30:52.366 [main] INFO  com.api.tests.ExampleBasicAPITest - User from service model: User{id=1, name='Leanne Graham', username='Bret', email='Sincere@april.biz', phone='1-770-736-8031 x56442', status='null'}
+00:30:52.366 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Get User By ID ==========
+00:30:52.366 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:30:52.366 [main] INFO  c.a.framework.listeners.TestListener - PASS: testGetUserById
+00:30:52.367 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testGetUserValidateBody
+00:30:52.367 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:30:52.367 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Get User - Validate Response Body ==========
+00:30:52.367 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787598052367
+00:30:52.553 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Get User - Validate Response Body ==========
+00:30:52.553 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:30:52.553 [main] INFO  c.a.framework.listeners.TestListener - PASS: testGetUserValidateBody
+00:30:52.554 [main] INFO  c.a.framework.listeners.TestListener - Starting test: testGetUsersAndVerifyCount
+00:30:52.554 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:30:52.554 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST START: Get Users - Verify Array Size ==========
+00:30:52.554 [main] INFO  com.api.tests.ExampleBasicAPITest - Timestamp: 1787598052554
+00:30:52.723 [main] INFO  com.api.tests.ExampleBasicAPITest - Total users returned: 10
+00:30:52.723 [main] INFO  com.api.tests.ExampleBasicAPITest - ✓ Users list is not empty
+00:30:52.724 [main] INFO  com.api.tests.ExampleBasicAPITest - ========== TEST END: Get Users - Verify Array Size ==========
+00:30:52.724 [main] INFO  com.api.tests.ExampleBasicAPITest - 
+00:30:52.724 [main] INFO  c.a.framework.listeners.TestListener - PASS: testGetUsersAndVerifyCount
